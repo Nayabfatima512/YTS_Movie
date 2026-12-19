@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>yts.gg</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+
+</head>
+
+<body>
+    <!-- header section  -->
+    <header>
+        <nav class="nav-bar flex justify-between bg-[#1d1d1d] p-3 border-1 border-b-olive-500">
+            <div class="nav-left">
+                <a href="">
+                    <Span class="text-lime-400 text-3xl font-bold">YTS.GG</Span>
+                </a>
+            </div>
+            <div class="nav-right flex gap-3 items-center ">
+                <div class="w-[250px] flex relative hidden lg:block">
+                    <i class="fa-solid fa-magnifying-glass 
+                    text-olive-400 absolute top-[10px] left-[10px] text-sm"></i>
+                    <input type="text" name="" class="search-bar text-olive-200 border-1 border-olive-400 focus:outline-none
+                     rounded-4xl py-[5px] pl-[30px] w-full" placeholder="Quick Search ">
+                </div>
+                <div class="ul flex gap-5">
+                    <ul class="nav-ul flex gap-5 text-olive-400 text-sm font-semibold">
+                        <a href="#" class="block lg:hidden ">
+                            <i class="fa-solid fa-magnifying-glass 
+                             text-olive-400  text-2xl" id="search-icon"></i></a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white">Home</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white">4K</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white hidden lg:block">trending</li>
+                            <span class="block lg:hidden">
+                                <i class="fa-solid fa-chart-simple"></i>
+                            </span>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white hidden lg:block">Browse Movie</li>
+                            <span class="block lg:hidden">
+                                <i class="fa-solid fa-table-list"></i>
+                            </span>
+                        </a>
+                    </ul>
+                    <ul class="flex text-white gap-3 text-sm font-semibold">
+                        <span class="block lg:hidden">
+                            <i class="fa-solid fa-user"></i>
+                        </span>
+
+
+                        <a href="">
+                            <li class="nav-link  hover:text-olive-400">Login</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-olive-400">Register</li>
+                        </a>
+
+
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- search seciton  -->
+    <div class="search-section bg-[#171717] py-[3rem] px-6 flex lg:justify-center hidden lg:flex" id="search_Movie">
+        <div>
+            <p class="text-olive-500 font-semibold text-xl">Search Term on YTS:</p>
+            <div class="flex  gap-5 my-3">
+                <div class="w-full md:w-[35rem] lg:w-[50rem]">
+                    <input type="text" class="input-search w-full bg-[#1d1d1d] text-olive-400 p-2 focus:outline-none"
+                        id="searchInput">
+                </div>
+                <button class="btn-search bg-lime-400 px-5 py-1 text-white font-semibold cursor-pointer"
+                    id="searchBtn">Search</button>
+            </div>
+            <div class="droup-list grid grid-cols-2 md:grid-cols-4 gap-7">
+                <div class="dropdown-main">
+                    <span class="text-olive-400">Quality:</span>
+                    <div class="dropdown bg-[#1d1d1d] text-olive-400 p-2 w-[8rem] rounded-[5px] my-3">
+                        <select name="quality" id="quality" class="focus:outline-none  bg-[#1d1d1d]">
+                            <option value="all">All</option>
+                            <option value="480p">480p</option>
+                            <option value="720p">720p</option>
+                            <option value="1080p">1080p</option>
+                            <option value="1080p.x265">1080p.x265</option>
+                            <option value="2160p">2160p</option>
+                            <option value="3D">3D</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dropdown-main">
+                    <span class="text-olive-400 ">Genre:</span>
+                    <div class="dropdown bg-[#1d1d1d] text-olive-400 p-2 w-[8rem] rounded-[5px] my-3">
+                        <select name="genre" id="genre" class=" bg-[#1d1d1d] focus:outline-none">
+                            <option value="all">All</option>
+                            <option value="action">Action</option>
+                            <option value="adventure">Adventure</option>
+                            <option value="animation">Animation</option>
+                            <option value="biography">Biography</option>
+                            <option value="comedy">Comedy</option>
+                            <option value="crime">Crime</option>
+                            <option value="documentary">Documentary</option>
+                            <option value="drama">Drama</option>
+                            <option value="family">Family</option>
+                            <option value="fantasy">Fantasy</option>
+                            <option value="film-noir">Film-Noir</option>
+                            <option value="game-show">Game-Show</option>
+                            <option value="history">History</option>
+                            <option value="horror">Horror</option>
+                            <option value="music">Music</option>
+                            <option value="musical">Musical</option>
+                            <option value="mystery">Mystery</option>
+                            <option value="news">News</option>
+                            <option value="reality-tv">Reality-TV</option>
+                            <option value="romance">Romance</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="sport">Sport</option>
+                            <option value="talk-show">Talk-Show</option>
+                            <option value="thriller">Thriller</option>
+                            <option value="war">War</option>
+                            <option value="western">Western</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dropdown-main">
+                    <span class="text-olive-400 ">Rating:</span>
+                    <div class="dropdown bg-[#1d1d1d] text-olive-400 p-2 w-[8rem] rounded-[5px] my-3">
+                        <select name="rating" id="rating" class="focus:outline-none  bg-[#1d1d1d]">
+                            <option value="0">All</option>
+                            <option value="9">9+</option>
+                            <option value="8">8+</option>
+                            <option value="7">7+</option>
+                            <option value="6">6+</option>
+                            <option value="5">5+</option>
+                            <option value="4">4+</option>
+                            <option value="3">3+</option>
+                            <option value="2">2+</option>
+                            <option value="1">1+</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="dropdown-main">
+                    <span class="text-olive-400">Order By:</span>
+                    <div class="dropdown bg-[#1d1d1d] text-olive-400 p-2 w-[8rem] rounded-[5px] my-3">
+                        <select name="" id="sortMovies" class="focus:outline-none bg-[#1d1d1d]">
+                            <option value="date_added-desc">Latest</option>
+                            <option value="date_added-asc">Oldest</option>
+                            <option value="seeds-desc">Seeds</option>
+                            <option value="peers-desc">Peers</option>
+                            <option value="rating-desc">IMDb Rating</option>
+                            <option value="like_count-decs">YTS Likes</option>
+                            <option value="year-decs">Year</option>
+                            <option value="title-asc">Alphabetical</option>
+                            <option value="download_count-desc">Downloads</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    <!-- main movies setion  -->
+    <main class="main-container  bg-[#1d1d1d] py-5">
+        <p class="text-lime-400 text-center text-xl">YTS YIFY Movies</p>
+        <div class="flex  justify-center gap-3 my-5" id="pagination">
+
+        </div>
+        <!-- movie Section -->
+        <div class="movies-conteiner px-[8rem] justify-center items-center grid grid-cols-2  md:grid-cols-3 lg:grid-cols-5 gap-7 "
+            id="movies-list">
+
+        </div>
+
+    </main>
+
+    <script src="javascript.js"></script>
+
+
+</body>
+
+</html>

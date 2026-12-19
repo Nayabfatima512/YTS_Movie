@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Detail</title>
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <body>
+    <!-- header section  -->
+    <header>
+        <nav class="nav-bar flex justify-between bg-[#1d1d1d] p-3 border-1 border-b-olive-500">
+            <div class="nav-left">
+                <a href="">
+                    <Span class="text-lime-400 text-3xl font-bold">YTS.GG</Span>
+                </a>
+            </div>
+            <div class="nav-right flex gap-3 items-center">
+                <div class="w-[250px] flex relative">
+                    <i class="fa-solid fa-magnifying-glass 
+                    text-olive-400 absolute top-[10px] left-[10px] text-sm"></i>
+                    <input type="text" name="" class="search-bar text-olive-200 border-1 border-olive-400 focus:outline-none
+                     rounded-4xl py-[5px] pl-[30px] w-full" placeholder="Quick Search ">
+                </div>
+                <div class="ul flex gap-5">
+                    <ul class="nav-ul flex gap-5 text-olive-400 text-sm font-semibold">
+                        <a href="">
+                            <li class="nav-link  hover:text-white">Home</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white">4K</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white">trending</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-white">Browse Movie</li>
+                        </a>
+                    </ul>
+                    <ul class="flex text-white gap-3 text-sm font-semibold">
+                        <a href="">
+                            <li class="nav-link  hover:text-olive-400">Login</li>
+                        </a>
+                        <a href="">
+                            <li class="nav-link  hover:text-olive-400">Register</li>
+                        </a>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+     <main class="main-container  bg-[#1d1d1d] py-5">
+        <!-- movie Section -->
+         <div class="detail-container px-[4rem] " id="movie-detail">
+            
+
+         </div>
+        
+
+    </main>
+
+    <script src="moviedetail.js"></script>
+</body>
+</html>
